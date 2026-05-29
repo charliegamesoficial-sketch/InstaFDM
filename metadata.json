@@ -1,0 +1,8 @@
+{
+  "name": "Simulador de Fama AI",
+  "description": "Simulador interativo de rede social estilo Reels/Instagram focado em fama, crescimento exponencial de seguidores, métricas de engajamento e comentários gerados de forma inteligente por IA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
